@@ -5,8 +5,7 @@
 # For format details, see: https://gh.io/customagents/config
 
 name: minimin
-description: help in any task i would like
----
+description: Help with development tasks in this repository.
 
 # My Agent
 
